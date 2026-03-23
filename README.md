@@ -68,7 +68,7 @@
   - `test_mcp.py` - MCP协议测试
 
 # 开发过程
-## 模块1: mcp 服务，2-3天
+## 模块1: mcp 服务
 
 ```code
 mcp = FastMCP.from_fastapi(app=app) # 导入fastapi 服务
@@ -85,7 +85,7 @@ mcp server 非常灵活，可以来源比较多样；
 - 从外部 openapi json 导入：导入外部其他的程序api json
 
 
-## 模块2: Fast API 后端开发，3-4天
+## 模块2: Fast API 
 
 ```code
 # 前后端交互的http接口，与业务相关的api
@@ -104,9 +104,8 @@ app.mount("/stock", stock_app)
 - 业务代码，services
 - fastapi路由，routers
 
-## 模块3: Streamlit 前端开发，1-2天
+## 模块3: Streamlit 前端开发
 
-> Streamlit 不是强制的，但是推荐掌握一下。帮助理解前后端如何交互。
 
 ## 开发过程
 - 模块进行划分：用户管理模块、股票管理模块、对话模块（主要模块）
@@ -115,5 +114,4 @@ app.mount("/stock", stock_app)
   - 大模型历史状态管理的过程
     - AdvancedSQLiteSession：主要依赖openai-agent的服务，不是很透明，比较简单
     - 自己实现：历史对话也输入给大模型，基于历史输入继续对话（限制最后10条历史对话作为输入，如果对话太长大模型忘记最开始信息）
-  - 对话：
 
